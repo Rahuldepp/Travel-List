@@ -1,0 +1,166 @@
+{
+  "trendingCities": [
+    {
+      "id": 1,
+      "name": "Paris",
+      "country": "France",
+      "lat": 48.8566,
+      "lng": 2.3522,
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+    },
+    {
+      "id": 2,
+      "name": "Tokyo",
+      "country": "Japan",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf"
+    },
+    {
+      "id": 3,
+      "name": "Rome",
+      "country": "Italy",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5"
+    },
+    {
+      "id": 4,
+      "name": "New York",
+      "country": "USA",
+      "lat": 40.7128,
+      "lng": -74.006,
+      "image": "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59"
+    }
+  ],
+
+  "countries": [
+    {
+      "id": 1,
+      "name": "France",
+      "lat": 48.8566, 
+      "lng": 2.3522,
+      "description": "France is famous for art, cuisine, and the Eiffel Tower.",
+      "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
+      "cities": [
+        { "id": 101, "name": "Paris", "lat": 48.8566, "lng": 2.3522, "image": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34" },
+        { "id": 102, "name": "Lyon", "lat": 45.764, "lng": 4.8357, "image": "https://images.unsplash.com/photo-1565099824688-e93eb20fe622" },
+        { "id": 103, "name": "Nice", "lat": 43.7102, "lng": 7.262, "image": "https://images.unsplash.com/photo-1505761671935-60b3a7427bad" },
+        { "id": 104, "name": "Marseille", "lat": 43.2965, "lng": 5.3698, "image": "https://images.unsplash.com/photo-1528909514045-2fa4ac7a08ba" }
+      ]
+    },
+
+    {
+      "id": 2,
+      "name": "Japan","lat": 35.6762, "lng": 139.6503,
+      "description": "Japan blends ancient culture with modern technology.",
+      "image": "https://images.unsplash.com/photo-1526481280691-3c469c6f3f8f",
+      "cities": [
+        { "id": 201, "name": "Tokyo", "lat": 35.6762, "lng": 139.6503, "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf" },
+        { "id": 202, "name": "Kyoto", "lat": 35.0116, "lng": 135.7681, "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e" },
+        { "id": 203, "name": "Osaka", "lat": 34.6937, "lng": 135.5023, "image": "https://images.unsplash.com/photo-1590559899731-a382839e5549" },
+        { "id": 204, "name": "Hiroshima", "lat": 34.3853, "lng": 132.4553, "image": "https://images.unsplash.com/photo-1601823984263-b87b59798b70" }
+      ]
+    },
+
+    {
+      "id": 3,
+      "name": "Italy","lat": 41.9028, "lng": 12.4964,
+      "description": "Italy is known for its historic cities and incredible food.",
+      "image": "https://images.unsplash.com/photo-1529156069898-49953e39b3ac",
+      "cities": [
+        { "id": 301, "name": "Rome", "lat": 41.9028, "lng": 12.4964, "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5" },
+        { "id": 302, "name": "Venice", "lat": 45.4408, "lng": 12.3155, "image": "https://images.unsplash.com/photo-1504893524553-b855bce32c67" },
+        { "id": 303, "name": "Florence", "lat": 43.7696, "lng": 11.2558, "image": "https://images.unsplash.com/photo-1543429257-3eb0b65d2a9a" },
+        { "id": 304, "name": "Milan", "lat": 45.4642, "lng": 9.19, "image": "https://images.unsplash.com/photo-1531572753322-ad063cecc140" }
+      ]
+    },
+
+    {
+      "id": 4,
+      "name": "USA", "lat": 40.7128, "lng": -74.006,
+      "description": "The United States offers diverse landscapes and iconic cities.",
+      "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29",
+      "cities": [
+        { "id": 401, "name": "New York", "lat": 40.7128, "lng": -74.006, "image": "https://images.unsplash.com/photo-1490578474895-699cd4e2cf59" },
+        { "id": 402, "name": "Los Angeles", "lat": 34.0522, "lng": -118.2437, "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" },
+        { "id": 403, "name": "Chicago", "lat": 41.8781, "lng": -87.6298, "image": "https://images.unsplash.com/photo-1494522855154-9297ac14b55f" },
+        { "id": 404, "name": "San Francisco", "lat": 37.7749, "lng": -122.4194, "image": "https://images.unsplash.com/photo-1501594907352-04cda38ebc29" }
+      ]
+    },
+
+    {
+      "id": 5,
+      "name": "India","lat": 28.6139, "lng": 77.209,
+      "description": "India offers rich culture, history, and diverse landscapes.",
+      "image": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da",
+      "cities": [
+        { "id": 501, "name": "Delhi", "lat": 28.6139, "lng": 77.209, "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5" },
+        { "id": 502, "name": "Mumbai", "lat": 19.076, "lng": 72.8777, "image": "https://images.unsplash.com/photo-1566552881560-0be862a7c445" },
+        { "id": 503, "name": "Jaipur", "lat": 26.9124, "lng": 75.7873, "image": "https://images.unsplash.com/photo-1599661046289-e31897846e41" },
+        { "id": 504, "name": "Goa", "lat": 15.2993, "lng": 74.124, "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e" }
+      ]
+    },
+    {
+  "id": 6,
+  "name": "Germany","lat": 48.1351, "lng": 11.5820,
+  "description": "Germany is known for its rich history, beautiful castles, and vibrant cities.",
+  "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b",
+  "cities": [
+    { "id": 301, "name": "Berlin", "lat": 52.5200, "lng": 13.4050, "image": "https://images.unsplash.com/photo-1560969184-10fe8719e047" },
+    { "id": 302, "name": "Munich", "lat": 48.1351, "lng": 11.5820, "image": "https://images.unsplash.com/photo-1595867818082-083862f3d630" },
+    { "id": 303, "name": "Hamburg", "lat": 53.5511, "lng": 9.9937, "image": "https://images.unsplash.com/photo-1509395176047-4a66953fd231" },
+    { "id": 304, "name": "Frankfurt", "lat": 50.1109, "lng": 8.6821, "image": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f" }
+  ]
+},
+{
+  "id": 7,
+  "name": "Turkey","lat": 41.0082, "lng": 28.9784,
+  "description": "Turkey connects Europe and Asia and is famous for its culture, cuisine, and historic sites.",
+  "image": "https://images.unsplash.com/photo-1541432901042-2d8bd64b4a9b",
+  "cities": [
+    { "id": 401, "name": "Istanbul", "lat": 41.0082, "lng": 28.9784, "image": "https://images.unsplash.com/photo-1524231757912-21f4fe3a7200" },
+    { "id": 402, "name": "Ankara", "lat": 39.9334, "lng": 32.8597, "image": "https://images.unsplash.com/photo-1583267746897-2cf415887172" },
+    { "id": 403, "name": "Antalya", "lat": 36.8969, "lng": 30.7133, "image": "https://images.unsplash.com/photo-1603569283847-aa295f0d016a" },
+    { "id": 404, "name": "Izmir", "lat": 38.4237, "lng": 27.1428, "image": "https://images.unsplash.com/photo-1598632640487-6ea4a5d65c6f" }
+  ]
+},
+{
+  "id": 8,
+  "name": "Sri Lanka","lat": 6.9271, "lng": 79.8612,
+  "description": "Sri Lanka is a tropical island known for beaches, tea plantations, and ancient ruins.",
+  "image": "https://images.unsplash.com/photo-1588598198321-9735f1a9c55c?auto=format&fit=crop&w=800&q=60",
+  "cities": [
+    {
+      "id": 501,
+      "name": "Colombo",
+      "lat": 6.9271,
+      "lng": 79.8612,
+      "image": "https://images.unsplash.com/photo-1586500036706-41963de24d8b?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": 502,
+      "name": "Kandy",
+      "lat": 7.2906,
+      "lng": 80.6337,
+      "image": "https://images.unsplash.com/photo-1599474924187-334a4ae5bd3c?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": 503,
+      "name": "Galle",
+      "lat": 6.0535,
+      "lng": 80.2210,
+      "image": "https://images.unsplash.com/photo-1580136579312-94651dfd596d?auto=format&fit=crop&w=800&q=60"
+    },
+    {
+      "id": 504,
+      "name": "Sigiriya",
+      "lat": 7.957,
+      "lng": 80.7603,
+      "image": "https://images.unsplash.com/photo-1580136579090-6c16c7d56a6c?auto=format&fit=crop&w=800&q=60"
+    }
+  ]
+}
+
+  ]
+}
